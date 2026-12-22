@@ -130,31 +130,24 @@
 
 ```ansi
 [LOG] Escaneando repositórios...
-[OK ] 4 operações ativas encontradas
+[OK ] 3 operações ativas encontradas
 ```
 
 <table align="center" cellspacing="15" cellpadding="0" border="0">
   <tr>
-    <td align="center" width="50%">
+    <td align="center" width="33%">
       <a href="https://github.com/Cm-Kauan/Clinica-de-Pacientes">
         <img src="https://raw.githubusercontent.com/Cm-Kauan/Cm-Kauan/main/assets/card-op1.svg" width="100%" />
       </a>
     </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/Cm-Kauan/Agenda-Python">
+    <td align="center" width="33%">
+      <a href="https://github.com/Cm-Kauan/Gestor-Financias">
         <img src="https://raw.githubusercontent.com/Cm-Kauan/Cm-Kauan/main/assets/card-op2.svg" width="100%" />
       </a>
     </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/Cm-Kauan/Estudos-Java">
+    <td align="center" width="33%">
+      <a href="https://github.com/Caakari/TrueCompass">
         <img src="https://raw.githubusercontent.com/Cm-Kauan/Cm-Kauan/main/assets/card-op3.svg" width="100%" />
-      </a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/Cm-Kauan/Calculado-Java">
-        <img src="https://raw.githubusercontent.com/Cm-Kauan/Cm-Kauan/main/assets/card-op4.svg" width="100%" />
       </a>
     </td>
   </tr>
